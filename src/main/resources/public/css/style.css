@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f9;
+}
+
+.navbar {
+    background-color: #2c3e50;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card-login {
+    max-width:400px;
+    margin:auto;
+}
+
+.btn {
+    background-color: #3498db;
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block;
+    padding: 6px 10px;
+    margin-right: 4px;
+    font-weight: bold;
+}
+
+.btn-mini {
+    width: 8px;
+}
+
+.btn-danger {
+    background-color: #e74c3c !important;
+}
+
+.btn-center {
+    display: block;
+    margin: 0 auto;
+}
+
+.txt {
+    width:95%;
+    padding:8px;
+    margin-bottom:10px;
+    text-align: center;
+}
+
+.lbl-danger {
+    color: #e74c3c !important;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table th, .table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.table th {
+    background-color: #3498db;
+    color: white;
+}
+
+table td {
+    text-align: center;
+}
+
+table td:first-child {
+    text-align: left;
+}
+
+.total {
+    text-align: right;
+    font-size: 18px;
+    margin-top: 15px;
+}
